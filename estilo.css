@@ -1,0 +1,20 @@
+:root { --papel: #F8F7F4; --tinta: #171916; --cinza: #5f615c; --linha: #d9d7d0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papel); color: var(--tinta);
+  font-family: Georgia, 'Times New Roman', serif; line-height: 1.65; font-size: 17px; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+header { text-align: center; border-bottom: 1px solid var(--tinta); padding-bottom: 28px; margin-bottom: 36px; }
+header img { width: 120px; height: 120px; }
+.eyebrow { font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: .28em;
+  text-transform: uppercase; color: var(--cinza); margin: 18px 0 6px; }
+h1 { font-weight: 400; font-size: 34px; margin: 0; }
+h2 { font-weight: 400; font-size: 22px; margin: 36px 0 8px; border-bottom: 1px solid var(--linha); padding-bottom: 6px; }
+a { color: var(--tinta); }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+.passos li { margin: 10px 0; }
+.caixa { border: 1px solid var(--tinta); padding: 18px 20px; margin: 24px 0; }
+nav { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-top: 18px;
+  font-family: Arial, Helvetica, sans-serif; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--linha); text-align: center;
+  font-size: 14px; color: var(--cinza); }
